@@ -1,0 +1,88 @@
+canonical_identifier: bkk:krp/KR1a0011/v1
+canonical_location: https://kanripo.org/bkk/KR1a0011/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 易數鈎隱圖
+  date: '2015-08-24 21:53:36.019264'
+  source:
+    repository: kanripo
+    path: KR1a0011
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR1a0011_000.yaml, hash: 'sha256:d4e191d6308293e2c3b1ff11b4d765965ef943445dabab889774ef6054dbafe5'}
+  - {seq: 1, filename: KR1a0011_001.yaml, hash: 'sha256:a564211e7eee646b06f6116abc49b9c91fee2edd96f590336a24bbe3311f29f5'}
+  - {seq: 2, filename: KR1a0011_002.yaml, hash: 'sha256:1e71f93f0b95343250b4fb5eb2fd895ce658d24306bad5f05fcb54e0eb8e1f8a'}
+  - {seq: 3, filename: KR1a0011_003.yaml, hash: 'sha256:ea1bcb8fe36079c192d887da3a649e43404e133aa3b3997af40b3d13ee3fd040'}
+  - {seq: 4, filename: KR1a0011_004.yaml, hash: 'sha256:acdc12b6c8fa1ac8278f00d1c44af493925cea801cfbcaadab9f4546ff5714bc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1a0011_000.markers.yaml, hash: 'sha256:2346328a8874be0aff919a2f4f5a12745b564702779501f1f2b81ea6aa0d003f'}
+  - {seq: 1, role: markers, filename: assets/KR1a0011_001.markers.yaml, hash: 'sha256:fdc7f500db8f77aeada509a5f74192610c9ee17614330e80f1696a910642826f'}
+  - {seq: 2, role: markers, filename: assets/KR1a0011_002.markers.yaml, hash: 'sha256:f5fa494ca72ad510dc4b4c4d2d38c3ae15196766904993853930cadc0ce56f10'}
+  - {seq: 3, role: markers, filename: assets/KR1a0011_003.markers.yaml, hash: 'sha256:116077f2fd861372980644e3013bf9ce2b977bef464c1609f2c33404971f297f'}
+  - {seq: 4, role: markers, filename: assets/KR1a0011_004.markers.yaml, hash: 'sha256:2427eeb72ef9118bbc8d02436f87590e7aae4c1ba7fc98f1bb84803320ad22cf'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1a0011_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 560
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1a0011_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 3434
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1a0011_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4019
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1a0011_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 2115
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR1a0011_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 3331
+  label: 易數鈎隱圖遺論九事
+  type: section
+  level: 1
+hash: sha256:186e4204f9ac07742164fb8384d7dd76015b200c23d102e2cb26437aeca943da
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
