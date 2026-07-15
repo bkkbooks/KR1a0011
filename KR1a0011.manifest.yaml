@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1a0011/v1
 canonical_location: https://kanripo.org/bkk/KR1a0011/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 易數鈎隱圖
   date: '2015-08-24 21:53:36.019264'
@@ -20,17 +20,17 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR1a0011_000.yaml, hash: 'sha256:222428abff465c34f03f321c329ddea139d70481b434e27d81021ddba16524ff'}
-  - {seq: 1, filename: KR1a0011_001.yaml, hash: 'sha256:e25370955fcc42424c51ac0cc7c82c6accc853516dc8adbcf8df36d29212f86a'}
-  - {seq: 2, filename: KR1a0011_002.yaml, hash: 'sha256:3949f92dc31ad9c21a2888ea52a58905a573f9121f83c109d7a50aa19c4da3fc'}
-  - {seq: 3, filename: KR1a0011_003.yaml, hash: 'sha256:4fc996360393d95fd4548d0835c5a0c81f9e8f2f4d09bb3f5ef3a441831b3d9e'}
-  - {seq: 4, filename: KR1a0011_004.yaml, hash: 'sha256:fdaabcabe1127c21cabf2d1227764b6319a854881cc079abb54c689893131514'}
+  - {seq: 0, filename: KR1a0011_000.yaml, hash: 'sha256:9a922577d7b834982d90e462c5a3b7b1476e07df2a7225576c1ac1d59f485221'}
+  - {seq: 1, filename: KR1a0011_001.yaml, hash: 'sha256:09b298279544b6fa10c92cccdeadbe0f6fc1232de3347989aa733b0d30917e26'}
+  - {seq: 2, filename: KR1a0011_002.yaml, hash: 'sha256:b1594abb531a69adb13e67e45ccb974f304da629d5392a3c5bdb2badcb549d28'}
+  - {seq: 3, filename: KR1a0011_003.yaml, hash: 'sha256:da9e1ea86fbe6e2231456b9a48a91d131bf4260f2f30432f273926f4c447e3c9'}
+  - {seq: 4, filename: KR1a0011_004.yaml, hash: 'sha256:b9362aa7f4680c7237b2da90a91be2783b317ac35abb1086f8f7e930c7c64772'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1a0011_000.markers.yaml, hash: 'sha256:43fcce6451005ff6af5c57bd5c18a7761d66fa185ecdc2686341a05b5d82fc91'}
-  - {seq: 1, role: markers, filename: assets/KR1a0011_001.markers.yaml, hash: 'sha256:dc8b61a7e312895fe30d5d056bc96780ca58f2894044ca5c7d8ab9328d769bde'}
-  - {seq: 2, role: markers, filename: assets/KR1a0011_002.markers.yaml, hash: 'sha256:1225f4c5657f1a493964343701fe12f4f3f19fc904adfe4422d1c9390a20109d'}
-  - {seq: 3, role: markers, filename: assets/KR1a0011_003.markers.yaml, hash: 'sha256:6f2228b2503bfa5116639100a4d2857fe30b1c3db910beff82bdf704e5e05b52'}
-  - {seq: 4, role: markers, filename: assets/KR1a0011_004.markers.yaml, hash: 'sha256:3412fccbf8e36a4e2da23495d1b39ac9562d96d60e8e6319bd1bd7348fdfda78'}
+  - {seq: 0, role: markers, filename: assets/KR1a0011_000.markers.yaml, hash: 'sha256:03ab5dbd52e2cb94fbe903dc7aaff244e72b9b3284ee2a654088654c7eea9ba7'}
+  - {seq: 1, role: markers, filename: assets/KR1a0011_001.markers.yaml, hash: 'sha256:6392daff18ce21e6ca97fd69b05990f201c8356c6b22805bef231f632383291f'}
+  - {seq: 2, role: markers, filename: assets/KR1a0011_002.markers.yaml, hash: 'sha256:e4803cd59d6eac6de835f86a4c1c66286fad0dd007f99778a1ab8c846d624ef4'}
+  - {seq: 3, role: markers, filename: assets/KR1a0011_003.markers.yaml, hash: 'sha256:7767bd0036a93819de4c0b4796c3a1402efd576b4523fd6beba89a7be9ac2af8'}
+  - {seq: 4, role: markers, filename: assets/KR1a0011_004.markers.yaml, hash: 'sha256:346df8821af17b6f57309720ec1bd7a53d4140513273cbfec2438d5b32f19d41'}
 table_of_contents:
 - ref:
     seq: 0
@@ -82,4 +82,7 @@ table_of_contents:
   label: 易數鈎隱圖遺論九事
   type: section
   level: 1
-hash: sha256:d52e18a92affbc37ddb962dd2cfe70d61ea9ee1996d626b60cec74015ae178a3
+hash: sha256:7ada6e509a4f4a5fa789e30a834811389be4e221401b7b485262815c37213c79
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
